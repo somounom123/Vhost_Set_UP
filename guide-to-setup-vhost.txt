@@ -1,0 +1,50 @@
+	###############################	
+	#    V-Host Configuration     #
+	###############################
+
+=> Step 1:
+
+ - navigate to driver(c) 
+	=> xampp 
+	   => apache 
+	      => conf 
+	         => extra
+
+ - open and edit file name (*) httpd-vhosts.conf
+
+ - scroll to the bottom of the file and add bellow code:
+
+	<VirtualHost *:80>
+    	    DocumentRoot "C:/xampp/htdocs/your_project_folder_name/public"
+            ServerName yourprojectname.test
+	</VirtualHost>
+
+ - save and close the file.
+
+-----------------------------------------------------------------------------
+
+=> step 2:
+
+ - open notepad and run it as an (!) admin (!)
+ 
+ - click on file => open or ctrl+o
+ 
+ - go to driver (c) 
+	=> Windows 
+	   => System32 
+	      => drivers 
+	         => etc 
+	            => on the bottom right corner on the Text Documents (*.txt) 
+					       click and choose All Files (*.*)
+ 
+ - open hosts and scroll to the bottom of the file and add bellow line :
+	
+	127.0.0.1 yourprojectname.test
+ 
+ - save and close the file.
+-------------------------------------------------------------------------------
+
+=> final step:
+
+ - restart xampp server
+ - go to your browser and enter the url
